@@ -1,0 +1,7 @@
+sources:
+  - name: raw
+    database: PROP_DB
+    schema: RAW
+    tables:
+      - name: PARCEL_UNIVERSE
+      - name: RESIDENTIAL_SALES

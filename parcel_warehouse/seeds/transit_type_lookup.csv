@@ -1,0 +1,21 @@
+route_id,route_name,transit_type,service_area
+Red,Red Line,CTA,City
+Orange,Orange Line,CTA,City
+G,Green Line,CTA,City
+Blue,Blue Line,CTA,City
+Pink,Pink Line,CTA,City
+P,Purple Line,CTA,City
+Brn,Brown Line,CTA,City
+Y,Yellow Line,CTA,City
+Org,Orange Line,CTA,City
+BNSF,Burlington Northern,Metra,Suburban
+MD-W,Milwaukee West,Metra,Suburban
+RI,Rock Island,Metra,Suburban
+UP-W,Union Pacific West,Metra,Suburban
+HC,Heritage Corridor,Metra,Suburban
+UP-NW,Union Pacific Northwest,Metra,Suburban
+NCS,North Central Service,Metra,Suburban
+SWS,Southwest Service,Metra,Suburban
+MD-N,Milwaukee North,Metra,Suburban
+ME,Metra Electric,Metra,Suburban
+UP-N,Union Pacific North,Metra,Suburban

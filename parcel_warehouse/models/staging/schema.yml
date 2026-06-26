@@ -1,0 +1,32 @@
+version: 2
+
+models:
+  - name: stg_residential_sales
+    columns:
+      - name: pin
+        tests:
+          - not_null
+      - name: sale_date
+        tests:
+          - not_null
+      - name: sale_price
+        tests:
+          - not_null
+
+  - name: stg_parcel_universe
+    columns:
+      - name: pin
+        tests:
+          - not_null
+      - name: tax_year
+        tests:
+          - not_null
+
+  - name: stg_cook_county_join
+    columns:
+      - name: pin
+        tests:
+          - not_null
+      - name: tax_year
+        tests:
+          - not_null

@@ -1,0 +1,150 @@
+version: 2
+
+models:
+  - name: int_dim_date
+    columns:
+      - name: dim_date_id
+        tests:
+          - unique
+          - not_null
+      - name: full_date
+        tests:
+          - unique
+          - not_null
+
+  - name: int_dim_month
+    columns:
+      - name: dim_month_id
+        tests:
+          - unique
+          - not_null
+      - name: year
+        tests:
+          - not_null
+      - name: month
+        tests:
+          - not_null
+
+  - name: int_dim_location
+    columns:
+      - name: dim_location_id
+        tests:
+          - unique
+          - not_null
+      - name: township_code
+        tests:
+          - unique
+          - not_null
+
+  - name: int_dim_property
+    columns:
+      - name: dim_property_id
+        tests:
+          - unique
+          - not_null
+      - name: pin
+        tests:
+          - not_null
+      - name: sale_year
+        tests:
+          - not_null
+
+  - name: int_dim_school_district
+    columns:
+      - name: dim_school_district_id
+        tests:
+          - unique
+          - not_null
+      - name: geoid
+        tests:
+          - unique
+          - not_null
+
+  - name: int_dim_transit
+    columns:
+      - name: dim_transit_id
+        tests:
+          - unique
+          - not_null
+      - name: route_id
+        tests:
+          - not_null
+      - name: stop_id
+        tests:
+          - not_null
+      - name: mode_type
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                - CTA
+                - Metra
+
+  - name: int_dim_district
+    columns:
+      - name: dim_district_id
+        tests:
+          - unique
+          - not_null
+      - name: current_commissioner_district
+        tests:
+          - not_null
+
+  - name: int_sales_transaction
+    columns:
+      - name: pin
+        tests:
+          - not_null
+      - name: sale_date
+        tests:
+          - not_null
+      - name: sale_price
+        tests:
+          - not_null
+      - name: township_code
+        tests:
+          - not_null
+      - name: doc_no
+        tests:
+          - not_null
+
+  - name: int_neighborhood_property
+    columns:
+      - name: neighborhood_property_fact_id
+        tests:
+          - unique
+          - not_null
+      - name: township_code
+        tests:
+          - not_null
+      - name: sale_year
+        tests:
+          - not_null
+      - name: sale_month_of_year
+        tests:
+          - not_null
+      - name: total_sales_count
+        tests:
+          - not_null
+      - name: avg_sale_price
+        tests:
+          - not_null
+
+  - name: int_property_life
+    columns:
+      - name: pin
+        tests:
+          - unique
+          - not_null
+      - name: first_sale_date
+        tests:
+          - not_null
+      - name: latest_sale_date
+        tests:
+          - not_null
+      - name: total_sales_count
+        tests:
+          - not_null
+      - name: cumulative_appreciation
+        tests:
+          - not_null

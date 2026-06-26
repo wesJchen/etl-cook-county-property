@@ -1,0 +1,33 @@
+version: 2
+
+models:
+  - name: fact_sales_transaction
+    columns:
+      - name: sales_transaction_fact_id
+        tests:
+          - unique
+          - not_null
+      - name: dim_date_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: dim_date_id
+      - name: dim_location_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_location')
+                field: dim_location_id
+      - name: dim_property_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_property')
+                field: dim_property_id
+      - name: sale_price
+        tests:
+          - not_null
